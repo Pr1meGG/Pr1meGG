@@ -1,26 +1,56 @@
-# Hi, I'm Nitesh Seni 👋
+<div align="center">
 
-**Junior AI Application Developer based in Abu Dhabi, UAE** — Python, FastAPI and API integration.
+# Nitesh Seni
 
-I prototype fast with AI coding agents, then verify before shipping: tests, CI, and an explain-back of what changed and why. Speed with a seatbelt.
+**Junior AI Application Developer · Abu Dhabi, UAE**
 
-## 🚀 Featured projects
+Python · FastAPI · API Integration · Open Source Contributor
 
-- **[SangeetFit](https://github.com/Pr1meGG/SangeetFit)** — AI virtual try-on hackathon app. Next.js + TypeScript, Tailwind, Redis, YouCam Skin AI and eCommerce APIs. Live on Vercel, with tests and GitHub Actions CI. → [Live demo](https://sangeet-fit.vercel.app)
-- **[acqr](https://github.com/Pr1meGG/acqr)** — AI code-review and learning platform. FastAPI backend, React + Monaco + xterm frontend, Python AST analysis. → [Live demo](https://acqr-amber.vercel.app)
-- **[hamari-awaaz-mgnrega-rajasthan](https://github.com/Pr1meGG/hamari-awaaz-mgnrega-rajasthan)** — Dockerized Flask + pandas dashboard making Rajasthan MGNREGA data accessible to low-literacy users.
+[LinkedIn](https://www.linkedin.com/in/niteshseni) · [Email](mailto:nseni3412@gmail.com) · [SangeetFit demo](https://sangeet-fit.vercel.app) · [acqr demo](https://acqr-kappa.vercel.app)
 
-## 🌱 Open source
+</div>
 
-- Merged contributions to [PyCalendar/icalendar](https://github.com/PyCalendar/icalendar): VTIMEZONE STANDARD/DAYLIGHT offset validation (#861) and TZID validation for DATE-TIME values (#864).
+---
 
-## 🛠️ Stack
+## About
 
-Python · FastAPI · Flask · TypeScript · Next.js · React · REST APIs · Redis · Docker · GitHub Actions · Vercel
+Fresh graduate building AI applications and automation tools. I prototype fast with AI coding agents, then verify before shipping — tests, CI, and an explain-back of what changed and why.
 
-## 📫 Reach me
+**Speed with a seatbelt.**
 
-- Email: nseni3412@gmail.com
-- LinkedIn: [linkedin.com/in/niteshseni](https://www.linkedin.com/in/niteshseni)
+## Featured Projects
 
-Open to junior AI application, automation and API-integration roles in Abu Dhabi and Dubai.
+| Project | What it does | Stack | Links |
+| --- | --- | --- | --- |
+| **[SangeetFit](https://github.com/Pr1meGG/SangeetFit)** | AI virtual try-on hackathon app using YouCam Skin AI and eCommerce APIs, with tests and CI | Next.js, TypeScript, Tailwind, Redis | [Live demo](https://sangeet-fit.vercel.app) |
+| **[acqr](https://github.com/Pr1meGG/acqr)** | AI code-review and learning platform with Python AST analysis | FastAPI, React, Monaco, xterm | [Live demo](https://acqr-kappa.vercel.app) |
+| **[Hamari Awaaz](https://github.com/Pr1meGG/hamari-awaaz-mgnrega-rajasthan)** | Dashboard making Rajasthan MGNREGA data accessible to low-literacy users | Flask, pandas, Docker | — |
+
+## Open Source
+
+Merged contributions to **[PyCalendar/icalendar](https://github.com/PyCalendar/icalendar)**:
+
+- VTIMEZONE `STANDARD`/`DAYLIGHT` offset validation — [#861](https://github.com/PyCalendar/icalendar/pull/861)
+- TZID validation for `DATE-TIME` values — [#864](https://github.com/PyCalendar/icalendar/pull/864)
+
+## Tech Stack
+
+**Languages:** Python, TypeScript, JavaScript, SQL
+
+**Backend:** FastAPI, Flask, REST APIs, Redis
+
+**Frontend:** React, Next.js, Tailwind CSS
+
+**Tools & Deployment:** Docker, GitHub Actions, Vercel, Git
+
+## How I Work
+
+1. **Prototype fast** — explore ideas quickly with AI agents.
+2. **Verify** — tests, CI checks, and manual review before shipping.
+3. **Explain** — document what changed, why, and the edge cases.
+
+## Currently
+
+- Based in **Abu Dhabi, UAE**
+- Open to junior **AI application, automation, and API-integration** roles in Abu Dhabi and Dubai
+- Reach me at **nseni3412@gmail.com**
