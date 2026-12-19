@@ -30,13 +30,12 @@ Fresh graduate building AI applications and automation tools. I prototype fast w
 
 Merged contributions to **[open-telemetry/opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai)**:
 
-- Lazy capture of OpenAI request iterators — [#864](https://github.com/open-telemetry/opentelemetry-python-genai/pull/864)
-- Google GenAI tuple-contents handling during capture — [#861](https://github.com/open-telemetry/opentelemetry-python-genai/pull/861)
+- Lazy capture of OpenAI request iterators — [#864](https://github.com/open-telemetry/opentelemetry-python-genai/pull/864) · merged 17 Dec 2026
+- Google GenAI tuple-contents handling during capture — [#861](https://github.com/open-telemetry/opentelemetry-python-genai/pull/861) · merged 11 Oct 2026
 
-Merged contributions to **[PyCalendar/icalendar](https://github.com/PyCalendar/icalendar)**:
+Open contribution to **[PyCalendar/icalendar](https://github.com/PyCalendar/icalendar)**:
 
-- VTIMEZONE `STANDARD`/`DAYLIGHT` offset validation — [#861](https://github.com/PyCalendar/icalendar/pull/861)
-- TZID validation for `DATE-TIME` values — [#864](https://github.com/PyCalendar/icalendar/pull/864)
+- Consistent parsing exceptions by default across all components — [#1874](https://github.com/PyCalendar/icalendar/pull/1874) · in review
 
 ## Tech Stack
 
