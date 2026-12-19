@@ -28,6 +28,11 @@ Fresh graduate building AI applications and automation tools. I prototype fast w
 
 ## Open Source
 
+Merged contributions to **[open-telemetry/opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai)**:
+
+- Lazy capture of OpenAI request iterators — [#864](https://github.com/open-telemetry/opentelemetry-python-genai/pull/864)
+- Google GenAI tuple-contents handling during capture — [#861](https://github.com/open-telemetry/opentelemetry-python-genai/pull/861)
+
 Merged contributions to **[PyCalendar/icalendar](https://github.com/PyCalendar/icalendar)**:
 
 - VTIMEZONE `STANDARD`/`DAYLIGHT` offset validation — [#861](https://github.com/PyCalendar/icalendar/pull/861)
@@ -41,7 +46,7 @@ Merged contributions to **[PyCalendar/icalendar](https://github.com/PyCalendar/i
 
 **Frontend:** React, Next.js, Tailwind CSS
 
-**Tools & Deployment:** Docker, GitHub Actions, Vercel, Git
+**Tools & Deployment:** Docker, GitHub Actions, Vercel, Git, OpenTelemetry
 
 ## How I Work
 
