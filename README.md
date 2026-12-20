@@ -22,6 +22,7 @@ Fresh graduate building AI applications and automation tools. I prototype fast w
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
+| **[PowerPulse](https://github.com/Pr1meGG/powerpulse)** | Day-ahead electricity demand forecasting for Great Britain, with 1,424.48 MW MAE and 2,520.23 MW RMSE on 8,760 held-out hours assuming a two-hour reporting delay. | Python, pandas, scikit-learn, FastAPI | [Live demo](https://powerpulse-results.onrender.com/) |
 | **[SangeetFit](https://github.com/Pr1meGG/SangeetFit)** | AI virtual try-on hackathon app using YouCam Skin AI and eCommerce APIs, with tests and CI | Next.js, TypeScript, Tailwind, Redis | [Live demo](https://sangeet-fit.vercel.app) |
 | **[acqr](https://github.com/Pr1meGG/acqr)** | AI code-review and learning platform with Python AST analysis | FastAPI, React, Monaco, xterm | [Live demo](https://acqr-kappa.vercel.app) |
 | **[Hamari Awaaz](https://github.com/Pr1meGG/hamari-awaaz-mgnrega-rajasthan)** | Dashboard making Rajasthan MGNREGA data accessible to low-literacy users | Flask, pandas, Docker | — |
