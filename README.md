@@ -42,7 +42,7 @@ Open contribution to **[PyCalendar/icalendar](https://github.com/PyCalendar/ical
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,nextjs,tailwind,redis,docker,githubactions&perline=9" alt="Tech stack icons" />
+<table><tr><td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" /><br /><sub>Python</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=fastapi" width="48" alt="FastAPI" /><br /><sub>FastAPI</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /><br /><sub>TypeScript</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /><br /><sub>React</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" /><br /><sub>Next.js</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind" /><br /><sub>Tailwind</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=redis" width="48" alt="Redis" /><br /><sub>Redis</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" /><br /><sub>Docker</sub></td><td align="center" width="90"><img src="https://skillicons.dev/icons?i=githubactions" width="48" alt="GitHub Actions" /><br /><sub>GitHub Actions</sub></td></tr></table>
 
 </div>
 
