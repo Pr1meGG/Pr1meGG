@@ -42,17 +42,9 @@ Open contribution to **[PyCalendar/icalendar](https://github.com/PyCalendar/ical
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,ts,js,react,nextjs,tailwind,redis,docker,githubactions,git,vercel&perline=13" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,nextjs,tailwind,redis,docker,githubactions&perline=9" alt="Tech stack icons" />
 
 </div>
-
-**Languages:** Python, TypeScript, JavaScript, SQL
-
-**Backend:** FastAPI, Flask, REST APIs, Redis
-
-**Frontend:** React, Next.js, Tailwind CSS
-
-**Tools & Deployment:** Docker, GitHub Actions, Vercel, Git, OpenTelemetry
 
 ## GitHub Stats
 
