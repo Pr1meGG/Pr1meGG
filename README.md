@@ -4,9 +4,9 @@
 
 **Junior AI Application Developer · Abu Dhabi, UAE**
 
-Python · FastAPI · API Integration · Open Source Contributor
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=520&lines=Python+%C2%B7+FastAPI+%C2%B7+LLM+APIs;AI-native+builder%2C+ships+fast+and+stable;Merged+OpenTelemetry+contributor" alt="Typing SVG" />
 
-[LinkedIn](https://www.linkedin.com/in/niteshseni) · [Email](mailto:nseni3412@gmail.com) · [SangeetFit demo](https://sangeet-fit.vercel.app) · [acqr demo](https://acqr-kappa.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/niteshseni) · [Email](mailto:seninitesh13@gmail.com) · [SangeetFit demo](https://sangeet-fit.vercel.app) · [acqr demo](https://acqr-kappa.vercel.app)
 
 </div>
 
@@ -40,6 +40,12 @@ Open contribution to **[PyCalendar/icalendar](https://github.com/PyCalendar/ical
 
 ## Tech Stack
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,ts,js,react,nextjs,tailwind,redis,docker,githubactions,git,vercel&perline=13" alt="Tech stack icons" />
+
+</div>
+
 **Languages:** Python, TypeScript, JavaScript, SQL
 
 **Backend:** FastAPI, Flask, REST APIs, Redis
@@ -47,6 +53,14 @@ Open contribution to **[PyCalendar/icalendar](https://github.com/PyCalendar/ical
 **Frontend:** React, Next.js, Tailwind CSS
 
 **Tools & Deployment:** Docker, GitHub Actions, Vercel, Git, OpenTelemetry
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Pr1meGG&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
+
+</div>
 
 ## How I Work
 
@@ -58,4 +72,4 @@ Open contribution to **[PyCalendar/icalendar](https://github.com/PyCalendar/ical
 
 - Based in **Abu Dhabi, UAE**
 - Open to junior **AI application, automation, and API-integration** roles in Abu Dhabi and Dubai
-- Reach me at **nseni3412@gmail.com**
+- Reach me at **seninitesh13@gmail.com**
