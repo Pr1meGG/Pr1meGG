@@ -6,7 +6,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=520&lines=Python+%C2%B7+FastAPI+%C2%B7+LLM+APIs;AI-native+builder%2C+ships+fast+and+stable;Merged+OpenTelemetry+contributor" alt="Typing SVG" />
 
-[LinkedIn](https://www.linkedin.com/in/niteshseni) · [Email](mailto:seninitesh13@gmail.com) · [SangeetFit demo](https://sangeet-fit.vercel.app) · [acqr demo](https://acqr-kappa.vercel.app)
+**[Portfolio](https://nitesh-portfolio-nine-phi.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/niteshseni) · [Email](mailto:seninitesh13@gmail.com) · [SangeetFit demo](https://sangeet-fit.vercel.app) · [acqr demo](https://acqr-kappa.vercel.app)
 
 </div>
 
